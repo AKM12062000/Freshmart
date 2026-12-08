@@ -1,0 +1,160 @@
+{
+  "shop": {
+    "name": "Malli Fresh Veg",
+    "phone": "918073814740",
+    "addr": "Hulimavu main road, Near more super market ",
+    "hours": "Open daily, 6 am to 9 pm",
+    "minOrder": 50,
+    "freeAbove": 100,
+    "fee": 48,
+    "slots": [
+      "Morning (7 am to 10 am)",
+      "Late morning (10 am to 1 pm)",
+      "Evening (4 pm to 7 pm)"
+    ],
+    "updated": "2026-12-08",
+    "area": "Hulimavu & nearby areas"
+  },
+  "items": [
+    {
+      "n": "Tomato",
+      "i": "🍅",
+      "p": 40,
+      "c": "Everyday",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Onion",
+      "i": "🧅",
+      "p": 35,
+      "c": "Everyday",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Potato",
+      "i": "🥔",
+      "p": 38,
+      "c": "Everyday",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Green chilli",
+      "i": "🌶️",
+      "p": 60,
+      "c": "Everyday",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Carrot",
+      "i": "🥕",
+      "p": 55,
+      "c": "Roots",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Beetroot",
+      "i": "🍠",
+      "p": 45,
+      "c": "Roots",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Radish",
+      "i": "🥕",
+      "p": 40,
+      "c": "Roots",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Brinjal",
+      "i": "🍆",
+      "p": 45,
+      "c": "Fruit veg",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Cucumber",
+      "i": "🥒",
+      "p": 35,
+      "c": "Fruit veg",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Capsicum",
+      "i": "🫑",
+      "p": 70,
+      "c": "Fruit veg",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Ladies finger",
+      "i": "🥬",
+      "p": 50,
+      "c": "Fruit veg",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Beans",
+      "i": "🫘",
+      "p": 80,
+      "c": "Fruit veg",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Cabbage",
+      "i": "🥬",
+      "p": 30,
+      "c": "Leafy",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Cauliflower",
+      "i": "🥦",
+      "p": 50,
+      "c": "Leafy",
+      "u": "",
+      "a": true
+    },
+    {
+      "n": "Spinach (bunch)",
+      "i": "🥬",
+      "p": 15,
+      "c": "Leafy",
+      "u": "bunch",
+      "a": true
+    },
+    {
+      "n": "Coriander (bunch)",
+      "i": "🌿",
+      "p": 10,
+      "c": "Leafy",
+      "u": "bunch",
+      "a": true
+    }
+  ],
+  "offers": {
+    "on": false,
+    "items": []
+  },
+  "savedAt": 1796737047776,
+  "feedback": [],
+  "fbSeen": [
+    "1796662224815_wdn7",
+    "1796662791513_okvc",
+    "1796661589411_w2oz",
+    "1796661524619_v82s"
+  ]
+}
