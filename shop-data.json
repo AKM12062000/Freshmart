@@ -1,293 +1,615 @@
 {
-  "shop": {
-    "name": "Malli Fresh Veg",
-    "phone": "918073814740",
-    "addr": "Hulimavu main road, Near more super market ",
-    "hours": "Open daily, 6 am to 9 pm",
-    "minOrder": 50,
-    "freeAbove": 100,
-    "fee": 48,
-    "slots": [
-      "Morning (7 am to 10 am)",
-      "Late morning (10 am to 1 pm)",
-      "Evening (4 pm to 7 pm)"
-    ],
-    "updated": "2026-12-10",
-    "area": "Hulimavu & nearby areas",
-    "autoWa": false,
-    "upiOn": true,
-    "upiId": "",
-    "upiQr": "",
-    "mapOn": false,
-    "mapUrl": ""
-  },
-  "items": [
-    {
-      "n": "Tomato",
-      "i": "🍅",
-      "p": 40,
-      "c": "Everyday",
-      "u": "",
-      "a": true,
-      "img": "images/tomato.jpg"
-    },
-    {
-      "n": "Onion",
-      "i": "🧅",
-      "p": 35,
-      "c": "Everyday",
-      "u": "",
-      "a": true,
-      "img": "images/onion.jpg"
-    },
-    {
-      "n": "Potato",
-      "i": "🥔",
-      "p": 38,
-      "c": "Everyday",
-      "u": "",
-      "a": true,
-      "img": "images/potato.jpg"
-    },
-    {
-      "n": "Green chilli",
-      "i": "🌶️",
-      "p": 60,
-      "c": "Everyday",
-      "u": "",
-      "a": true,
-      "img": "images/green-chilli.jpg"
-    },
-    {
-      "n": "Carrot",
-      "i": "🥕",
-      "p": 55,
-      "c": "Roots",
-      "u": "",
-      "a": true,
-      "img": "images/carrot.jpg"
-    },
-    {
-      "n": "Beetroot",
-      "i": "🍠",
-      "p": 45,
-      "c": "Roots",
-      "u": "",
-      "a": true,
-      "img": "images/beetroot.svg"
-    },
-    {
-      "n": "Radish",
-      "i": "🥕",
-      "p": 40,
-      "c": "Roots",
-      "u": "",
-      "a": true,
-      "img": "images/radish.jpg"
-    },
-    {
-      "n": "Brinjal",
-      "i": "🍆",
-      "p": 45,
-      "c": "Fruit veg",
-      "u": "",
-      "a": true,
-      "img": "images/brinjal.jpg"
-    },
-    {
-      "n": "Cucumber",
-      "i": "🥒",
-      "p": 35,
-      "c": "Fruit veg",
-      "u": "",
-      "a": true,
-      "img": "images/cucumber.jpg"
-    },
-    {
-      "n": "Capsicum",
-      "i": "🫑",
-      "p": 70,
-      "c": "Fruit veg",
-      "u": "",
-      "a": true,
-      "img": "images/capsicum.svg"
-    },
-    {
-      "n": "Ladies finger",
-      "i": "🥬",
-      "p": 50,
-      "c": "Fruit veg",
-      "u": "",
-      "a": true,
-      "img": "images/ladies-finger.jpg"
-    },
-    {
-      "n": "Beans",
-      "i": "🫘",
-      "p": 80,
-      "c": "Fruit veg",
-      "u": "",
-      "a": true,
-      "img": "images/beans.svg"
-    },
-    {
-      "n": "Cabbage",
-      "i": "🥬",
-      "p": 30,
-      "c": "Leafy",
-      "u": "",
-      "a": true,
-      "img": "images/cabbage.jpg"
-    },
-    {
-      "n": "Cauliflower",
-      "i": "🥦",
-      "p": 50,
-      "c": "Leafy",
-      "u": "",
-      "a": true,
-      "img": "images/cauliflower.jpg"
-    },
-    {
-      "n": "Spinach (bunch)",
-      "i": "🥬",
-      "p": 15,
-      "c": "Leafy",
-      "u": "bunch",
-      "a": true,
-      "img": "images/spinach.svg"
-    },
-    {
-      "n": "Coriander (bunch)",
-      "i": "🌿",
-      "p": 10,
-      "c": "Leafy",
-      "u": "bunch",
-      "a": true,
-      "img": "images/coriander.jpg"
-    }
-  ],
-  "offers": {
-    "on": false,
-    "items": []
-  },
-  "savedAt": 1796922073546,
-  "feedback": [],
-  "fbSeen": [
-    "1796662224815_wdn7",
-    "1796662791513_okvc",
-    "1796661589411_w2oz",
-    "1796661524619_v82s"
-  ],
-  "orders": [
-    {
-      "id": "1796837247563_2nfb",
-      "num": "09122026_001",
-      "ts": 1796837247563,
-      "d": "2026-12-09",
-      "tm": "22:57",
-      "n": "TestUser",
-      "ph": "9876543210",
-      "m": "delivery",
-      "ad": "12 Main Rd",
-      "pin": "",
-      "slot": "Morning (7 am to 10 am)",
-      "pay": "Cash on delivery",
-      "unavail": "replace",
-      "cnote": "Firm tomatoes please",
-      "lines": [
-        {
-          "n": "Tomato",
-          "q": 1,
-          "u": "",
-          "p": 40,
-          "amt": 40
-        },
-        {
-          "n": "Onion",
-          "q": 0.5,
-          "u": "",
-          "p": 35,
-          "amt": 17.5
-        }
-      ],
-      "items": "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
-      "sub": 57.5,
-      "fee": 48,
-      "total": 105.5,
-      "status": "received",
-      "note": ""
-    },
-    {
-      "id": "1796750720439_d2ck",
-      "num": "08122026_002",
-      "ts": 1796750720439,
-      "d": "2026-12-08",
-      "tm": "22:55",
-      "n": "Karthik",
-      "ph": "9876543210",
-      "m": "delivery",
-      "ad": "12 Main Rd",
-      "pin": "",
-      "slot": "Morning (7 am to 10 am)",
-      "pay": "Cash on delivery",
-      "unavail": "",
-      "cnote": "",
-      "items": "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
-      "sub": 57.5,
-      "fee": 48,
-      "total": 105.5,
-      "status": "received",
-      "note": ""
-    },
-    {
-      "id": "1796750702979_bj2t",
-      "num": "08122026_001",
-      "ts": 1796750702979,
-      "d": "2026-12-08",
-      "tm": "22:55",
-      "n": "Karthik",
-      "ph": "9876543210",
-      "m": "delivery",
-      "ad": "12 Main Rd",
-      "pin": "",
-      "slot": "Morning (7 am to 10 am)",
-      "pay": "Cash on delivery",
-      "unavail": "",
-      "cnote": "",
-      "items": "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
-      "sub": 57.5,
-      "fee": 48,
-      "total": 105.5,
-      "status": "out",
-      "note": ""
-    },
-    {
-      "id": "1796749536935_ljvn",
-      "num": "6935",
-      "ts": 1796749536935,
-      "d": "2026-12-08",
-      "tm": "22:35",
-      "n": "Karthik",
-      "ph": "9876543210",
-      "m": "delivery",
-      "ad": "12 Main Rd",
-      "pin": "",
-      "slot": "Morning (7 am to 10 am)",
-      "pay": "Cash on delivery",
-      "unavail": "",
-      "cnote": "",
-      "items": "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
-      "sub": 57.5,
-      "fee": 48,
-      "total": 105.5,
-      "status": "received",
-      "note": ""
-    }
-  ],
-  "ordSeen": [
-    "1796747271601_pe2c",
-    "1796747160886_u7y9",
-    "1796748226704_hkqh"
-  ]
+    "shop":  {
+                 "name":  "Malli Fresh Veg",
+                 "phone":  "918073814740",
+                 "addr":  "Hulimavu main road, Near more super market ",
+                 "hours":  "Open daily, 6 am to 9 pm",
+                 "minOrder":  50,
+                 "freeAbove":  100,
+                 "fee":  48,
+                 "slots":  [
+                               "Morning (7 am to 10 am)",
+                               "Late morning (10 am to 1 pm)",
+                               "Evening (4 pm to 7 pm)"
+                           ],
+                 "updated":  "2026-12-13",
+                 "area":  "Hulimavu \u0026 nearby areas",
+                 "autoWa":  false,
+                 "upiOn":  true,
+                 "upiId":  "",
+                 "upiQr":  "",
+                 "mapOn":  false,
+                 "mapUrl":  ""
+             },
+    "items":  [
+                  {
+                      "n":  "Tomato (Nati)",
+                      "i":  "🍅",
+                      "p":  45,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/tomato-nati.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Tomato (Farm)",
+                      "i":  "🍅",
+                      "p":  40,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/tomato.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Potato",
+                      "i":  "🥔",
+                      "p":  38,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/potato.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Onion",
+                      "i":  "🧅",
+                      "p":  35,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/onion.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Green chilli",
+                      "i":  "🌶️",
+                      "p":  60,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/green-chilli.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Carrot",
+                      "i":  "🥕",
+                      "p":  55,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/carrot.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Beans",
+                      "i":  "🫘",
+                      "p":  80,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/beans.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Pumpkin",
+                      "i":  "🎃",
+                      "p":  35,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/pumpkin.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Cabbage",
+                      "i":  "🥬",
+                      "p":  30,
+                      "c":  "Leafy",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/cabbage.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Cauliflower",
+                      "i":  "🥦",
+                      "p":  50,
+                      "c":  "Leafy",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/cauliflower.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Pointed gourd (Parwal)",
+                      "i":  "🥒",
+                      "p":  70,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/pointed-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Taro root (Arvi)",
+                      "i":  "🥔",
+                      "p":  60,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/taro-root.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Brinjal (Small Purple)",
+                      "i":  "🍆",
+                      "p":  45,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/brinjal.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Brinjal (Long Purple)",
+                      "i":  "🍆",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/brinjal-long.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Brinjal (Green)",
+                      "i":  "🍆",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/brinjal-green.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Ridge gourd",
+                      "i":  "🥒",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/ridge-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Bottle gourd",
+                      "i":  "🥬",
+                      "p":  40,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/bottle-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Capsicum",
+                      "i":  "🫑",
+                      "p":  70,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/capsicum.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Yardlong beans",
+                      "i":  "🫘",
+                      "p":  65,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/yardlong-beans.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Chow chow",
+                      "i":  "🍐",
+                      "p":  40,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/chow-chow.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Radish",
+                      "i":  "🥕",
+                      "p":  40,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/radish.jpg",
+                      "l":  false,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Beetroot",
+                      "i":  "🍠",
+                      "p":  45,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/beetroot.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Sweet potato",
+                      "i":  "🍠",
+                      "p":  50,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/sweet-potato.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Cucumber",
+                      "i":  "🥒",
+                      "p":  35,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/cucumber.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Ladies finger",
+                      "i":  "🥬",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/ladies-finger.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Coriander (bunch)",
+                      "i":  "🌿",
+                      "p":  10,
+                      "c":  "Leafy",
+                      "u":  "bunch",
+                      "a":  true,
+                      "img":  "images/coriander.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Mint (bunch)",
+                      "i":  "🌿",
+                      "p":  10,
+                      "c":  "Leafy",
+                      "u":  "bunch",
+                      "a":  true,
+                      "img":  "images/mint.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Curry leaves (bunch)",
+                      "i":  "🌿",
+                      "p":  10,
+                      "c":  "Leafy",
+                      "u":  "bunch",
+                      "a":  true,
+                      "img":  "images/curry-leaves.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Garlic",
+                      "i":  "🧄",
+                      "p":  160,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/garlic.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Ginger",
+                      "i":  "🫚",
+                      "p":  120,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/ginger.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Lemon",
+                      "i":  "🍋",
+                      "p":  5,
+                      "c":  "Fruit veg",
+                      "u":  "piece",
+                      "a":  true,
+                      "img":  "images/lemon.jpg",
+                      "l":  true,
+                      "ev":  true
+                  },
+                  {
+                      "n":  "Drumstick",
+                      "i":  "🫛",
+                      "p":  80,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/drumstick.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Mangalore cucumber",
+                      "i":  "🍈",
+                      "p":  40,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/mangalore-cucumber.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Green peas",
+                      "i":  "🫛",
+                      "p":  90,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/green-peas.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Turnip",
+                      "i":  "🥕",
+                      "p":  50,
+                      "c":  "Roots",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/turnip.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Broccoli",
+                      "i":  "🥦",
+                      "p":  120,
+                      "c":  "Leafy",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/broccoli.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Bitter gourd",
+                      "i":  "🥒",
+                      "p":  60,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/bitter-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Snake gourd",
+                      "i":  "🥒",
+                      "p":  45,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/snake-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Ivy gourd",
+                      "i":  "🥒",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/ivy-gourd.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Raw papaya",
+                      "i":  "🍈",
+                      "p":  40,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/raw-papaya.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Plantain (Raw banana)",
+                      "i":  "🍌",
+                      "p":  50,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "img":  "images/plantain.jpg",
+                      "l":  true,
+                      "ev":  false
+                  },
+                  {
+                      "n":  "Cluster beans",
+                      "i":  "🫘",
+                      "p":  60,
+                      "c":  "Fruit veg",
+                      "u":  "",
+                      "a":  true,
+                      "l":  true,
+                      "img":  "images/cluster-beans.jpg",
+                      "ev":  false
+                  }
+              ],
+    "offers":  {
+                   "on":  false,
+                   "items":  [
+
+                             ]
+               },
+    "savedAt":  1797164000000,
+    "feedback":  [
+
+                 ],
+    "fbSeen":  [
+                   "1796662224815_wdn7",
+                   "1796662791513_okvc",
+                   "1796661589411_w2oz",
+                   "1796661524619_v82s"
+               ],
+    "orders":  [
+                   {
+                       "id":  "1796837247563_2nfb",
+                       "num":  "09122026_001",
+                       "ts":  1796837247563,
+                       "d":  "2026-12-09",
+                       "tm":  "22:57",
+                       "n":  "TestUser",
+                       "ph":  "9876543210",
+                       "m":  "delivery",
+                       "ad":  "12 Main Rd",
+                       "pin":  "",
+                       "slot":  "Morning (7 am to 10 am)",
+                       "pay":  "Cash on delivery",
+                       "unavail":  "replace",
+                       "cnote":  "Firm tomatoes please",
+                       "lines":  [
+                                     {
+                                         "n":  "Tomato",
+                                         "q":  1,
+                                         "u":  "",
+                                         "p":  40,
+                                         "amt":  40
+                                     },
+                                     {
+                                         "n":  "Onion",
+                                         "q":  0.5,
+                                         "u":  "",
+                                         "p":  35,
+                                         "amt":  17.5
+                                     }
+                                 ],
+                       "items":  "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
+                       "sub":  57.5,
+                       "fee":  48,
+                       "total":  105.5,
+                       "status":  "received",
+                       "note":  ""
+                   },
+                   {
+                       "id":  "1796750720439_d2ck",
+                       "num":  "08122026_002",
+                       "ts":  1796750720439,
+                       "d":  "2026-12-08",
+                       "tm":  "22:55",
+                       "n":  "Karthik",
+                       "ph":  "9876543210",
+                       "m":  "delivery",
+                       "ad":  "12 Main Rd",
+                       "pin":  "",
+                       "slot":  "Morning (7 am to 10 am)",
+                       "pay":  "Cash on delivery",
+                       "unavail":  "",
+                       "cnote":  "",
+                       "items":  "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
+                       "sub":  57.5,
+                       "fee":  48,
+                       "total":  105.5,
+                       "status":  "received",
+                       "note":  ""
+                   },
+                   {
+                       "id":  "1796750702979_bj2t",
+                       "num":  "08122026_001",
+                       "ts":  1796750702979,
+                       "d":  "2026-12-08",
+                       "tm":  "22:55",
+                       "n":  "Karthik",
+                       "ph":  "9876543210",
+                       "m":  "delivery",
+                       "ad":  "12 Main Rd",
+                       "pin":  "",
+                       "slot":  "Morning (7 am to 10 am)",
+                       "pay":  "Cash on delivery",
+                       "unavail":  "",
+                       "cnote":  "",
+                       "items":  "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
+                       "sub":  57.5,
+                       "fee":  48,
+                       "total":  105.5,
+                       "status":  "out",
+                       "note":  ""
+                   },
+                   {
+                       "id":  "1796749536935_ljvn",
+                       "num":  "6935",
+                       "ts":  1796749536935,
+                       "d":  "2026-12-08",
+                       "tm":  "22:35",
+                       "n":  "Karthik",
+                       "ph":  "9876543210",
+                       "m":  "delivery",
+                       "ad":  "12 Main Rd",
+                       "pin":  "",
+                       "slot":  "Morning (7 am to 10 am)",
+                       "pay":  "Cash on delivery",
+                       "unavail":  "",
+                       "cnote":  "",
+                       "items":  "• Tomato: 1 kg = ₹40\n• Onion: 0.5 kg = ₹17.5",
+                       "sub":  57.5,
+                       "fee":  48,
+                       "total":  105.5,
+                       "status":  "received",
+                       "note":  ""
+                   }
+               ],
+    "ordSeen":  [
+                    "1796747271601_pe2c",
+                    "1796747160886_u7y9",
+                    "1796748226704_hkqh"
+                ]
 }
